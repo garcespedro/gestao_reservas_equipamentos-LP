@@ -1,0 +1,1 @@
+Em sistema.h alterei a enum do tipo de espaço e em espaço.c alterei as funções criar espaço e atualizar espaço , alterei também em input.h a mensagem para obter a capacidade e o tamanho da capacidade.

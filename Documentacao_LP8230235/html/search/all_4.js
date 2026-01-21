@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['eliminarcliente_0',['eliminarCliente',['../clientes_8c.html#a5020b2810feb4426253cb33456cc672f',1,'eliminarCliente(Sistema *sistema):&#160;clientes.c'],['../clientes_8h.html#a5020b2810feb4426253cb33456cc672f',1,'eliminarCliente(Sistema *sistema):&#160;clientes.c']]],
+  ['eliminarequipamento_1',['eliminarEquipamento',['../equipamentos_8c.html#a43c7e2e10e609f184af247524e588dfd',1,'eliminarEquipamento(Sistema *sistema):&#160;equipamentos.c'],['../equipamentos_8h.html#a43c7e2e10e609f184af247524e588dfd',1,'eliminarEquipamento(Sistema *sistema):&#160;equipamentos.c']]],
+  ['eliminarespaco_2',['eliminarEspaco',['../espacos_8c.html#a963a8898b1a39a58330cafb39ad46af9',1,'eliminarEspaco(Sistema *sistema):&#160;espacos.c'],['../espacos_8h.html#a963a8898b1a39a58330cafb39ad46af9',1,'eliminarEspaco(Sistema *sistema):&#160;espacos.c']]],
+  ['eliminarreserva_3',['eliminarReserva',['../reservas_8c.html#a1a0db59f479e0b909a5290bb38dd7269',1,'eliminarReserva(Sistema *sistema):&#160;reservas.c'],['../reservas_8h.html#a1a0db59f479e0b909a5290bb38dd7269',1,'eliminarReserva(Sistema *sistema):&#160;reservas.c']]],
+  ['em_5fmanutencao_4',['EM_MANUTENCAO',['../sistema_8h.html#a7798c1385e8c3c9babaffe702a6e11a8a4fab4911dc14a678fbc9d934d3666b8c',1,'sistema.h']]],
+  ['email_5',['email',['../struct_cliente.html#a1af006394283e4d19f5c023297627b67',1,'Cliente']]],
+  ['encontraridcliente_6',['encontrarIdCliente',['../clientes_8c.html#a1a611fc927b478953f3d9ada7b45327a',1,'clientes.c']]],
+  ['encontraridequipamento_7',['encontrarIdEquipamento',['../equipamentos_8c.html#a3ec70d9708037431ec537de09817173c',1,'equipamentos.c']]],
+  ['encontraridespaco_8',['encontrarIdEspaco',['../espacos_8c.html#a486a159f66a75ef078dfd251c6c3f733',1,'espacos.c']]],
+  ['equi_5fdisponivel_9',['EQUI_DISPONIVEL',['../sistema_8h.html#a7798c1385e8c3c9babaffe702a6e11a8a37a0e35320bbe31efc5dd5191ec6cd74',1,'sistema.h']]],
+  ['equi_5freservado_10',['EQUI_RESERVADO',['../sistema_8h.html#a7798c1385e8c3c9babaffe702a6e11a8abe22d6df7dce2ed3ecf98a452318deb2',1,'sistema.h']]],
+  ['equipamento_11',['Equipamento',['../struct_equipamento.html',1,'']]],
+  ['equipamentos_12',['equipamentos',['../struct_sistema.html#a65ea5a031f2fb3411b56b2ccdd132b61',1,'Sistema']]],
+  ['equipamentos_2ec_13',['equipamentos.c',['../equipamentos_8c.html',1,'']]],
+  ['equipamentos_2eh_14',['equipamentos.h',['../equipamentos_8h.html',1,'']]],
+  ['espaco_15',['Espaco',['../struct_espaco.html',1,'']]],
+  ['espaco_5fexterno_16',['ESPACO_EXTERNO',['../sistema_8h.html#a3af39077e9b21315c85795b99f4ec4f1a6eff50395749ea06e4a27d8a2ff493ae',1,'sistema.h']]],
+  ['espacos_17',['espacos',['../struct_sistema.html#a97c466bd4395e509920033e648963404',1,'Sistema']]],
+  ['espacos_2ec_18',['espacos.c',['../espacos_8c.html',1,'']]],
+  ['espacos_2eh_19',['espacos.h',['../espacos_8h.html',1,'']]],
+  ['estado_20',['estado',['../struct_espaco.html#a5a6606d6721f927db8515af765e197ca',1,'Espaco::estado'],['../struct_reserva.html#a0be59bcc964f51dc7b9da8752ba223b1',1,'Reserva::estado'],['../struct_equipamento.html#a76228485c93f8dc3ed21c07e672696d1',1,'Equipamento::estado']]],
+  ['estadoequipamento_21',['EstadoEquipamento',['../sistema_8h.html#a7798c1385e8c3c9babaffe702a6e11a8',1,'sistema.h']]],
+  ['estadoespaco_22',['EstadoEspaco',['../sistema_8h.html#ac703b0247eba04c3492b11d026206ae1',1,'sistema.h']]],
+  ['estadoreserva_23',['EstadoReserva',['../sistema_8h.html#a8c6b0209eff099f5665c6267e789510b',1,'sistema.h']]]
+];

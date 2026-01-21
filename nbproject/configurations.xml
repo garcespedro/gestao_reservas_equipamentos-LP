@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configurationDescriptor version="100">
+  <logicalFolder name="root" displayName="root" projectFiles="true" kind="ROOT">
+    <logicalFolder name="HeaderFiles"
+                   displayName="Header Files"
+                   projectFiles="true">
+      <itemPath>clientes.h</itemPath>
+      <itemPath>equipamentos.h</itemPath>
+      <itemPath>espacos.h</itemPath>
+      <itemPath>input.h</itemPath>
+      <itemPath>input_clientes.h</itemPath>
+      <itemPath>input_equipamentos.h</itemPath>
+      <itemPath>input_espacos.h</itemPath>
+      <itemPath>input_reservas.h</itemPath>
+      <itemPath>reservas.h</itemPath>
+      <itemPath>sistema.h</itemPath>
+    </logicalFolder>
+    <logicalFolder name="ResourceFiles"
+                   displayName="Resource Files"
+                   projectFiles="true">
+    </logicalFolder>
+    <logicalFolder name="SourceFiles"
+                   displayName="Source Files"
+                   projectFiles="true">
+      <itemPath>clientes.c</itemPath>
+      <itemPath>equipamentos.c</itemPath>
+      <itemPath>espacos.c</itemPath>
+      <itemPath>input.c</itemPath>
+      <itemPath>input_clientes.c</itemPath>
+      <itemPath>input_equipamentos.c</itemPath>
+      <itemPath>input_espacos.c</itemPath>
+      <itemPath>input_reservas.c</itemPath>
+      <itemPath>main.c</itemPath>
+      <itemPath>reservas.c</itemPath>
+      <itemPath>sistema.c</itemPath>
+    </logicalFolder>
+    <logicalFolder name="TestFiles"
+                   displayName="Test Files"
+                   projectFiles="false"
+                   kind="TEST_LOGICAL_FOLDER">
+    </logicalFolder>
+    <logicalFolder name="ExternalFiles"
+                   displayName="Important Files"
+                   projectFiles="false"
+                   kind="IMPORTANT_FILES_FOLDER">
+      <itemPath>Makefile</itemPath>
+    </logicalFolder>
+  </logicalFolder>
+  <projectmakefile>Makefile</projectmakefile>
+  <confs>
+    <conf name="Debug" type="1">
+      <toolsSet>
+        <compilerSet>default</compilerSet>
+        <dependencyChecking>true</dependencyChecking>
+        <rebuildPropChanged>false</rebuildPropChanged>
+      </toolsSet>
+      <compileType>
+      </compileType>
+      <item path="clientes.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="clientes.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="equipamentos.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="equipamentos.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="espacos.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="espacos.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="input.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="input.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="input_clientes.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="input_clientes.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="input_equipamentos.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="input_equipamentos.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="input_espacos.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="input_espacos.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="input_reservas.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="input_reservas.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="main.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="reservas.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="reservas.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="sistema.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="sistema.h" ex="false" tool="3" flavor2="0">
+      </item>
+    </conf>
+    <conf name="Release" type="1">
+      <toolsSet>
+        <compilerSet>default</compilerSet>
+        <dependencyChecking>true</dependencyChecking>
+        <rebuildPropChanged>false</rebuildPropChanged>
+      </toolsSet>
+      <compileType>
+        <cTool>
+          <developmentMode>5</developmentMode>
+        </cTool>
+        <ccTool>
+          <developmentMode>5</developmentMode>
+        </ccTool>
+        <fortranCompilerTool>
+          <developmentMode>5</developmentMode>
+        </fortranCompilerTool>
+        <asmTool>
+          <developmentMode>5</developmentMode>
+        </asmTool>
+      </compileType>
+      <item path="clientes.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="clientes.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="equipamentos.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="equipamentos.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="espacos.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="espacos.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="input.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="input.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="input_clientes.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="input_clientes.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="input_equipamentos.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="input_equipamentos.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="input_espacos.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="input_espacos.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="input_reservas.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="input_reservas.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="main.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="reservas.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="reservas.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="sistema.c" ex="false" tool="0" flavor2="0">
+      </item>
+      <item path="sistema.h" ex="false" tool="3" flavor2="0">
+      </item>
+    </conf>
+  </confs>
+</configurationDescriptor>
